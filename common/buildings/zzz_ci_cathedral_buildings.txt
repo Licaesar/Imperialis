@@ -1,9 +1,10 @@
-﻿# Override de great_project_cathedral_01, _02 e _03 (common/buildings/pam_buildings.txt, CK3 1.20.1), copias do vanilla. Mudanca
+﻿# Override de great_project_cathedral_01, _02 e _03 (common/buildings/pam_buildings.txt, CK3 1.21.0), copias do vanilla. Mudanca
 # marcada com 'Imperialis' (marco 3, fase 3b.2): so o is_enabled aceita tambem ci_imperial_fulfillment; sem isso a catedral pronta
-# ficaria desligada (sem os modificadores de piedade, opiniao e desenvolvimento) para o titular Imperialis. As constantes @illustration_*
+# ficaria desligada (sem os modificadores de piedade, opiniao e prosperidade) para o titular Imperialis. As constantes @illustration_*
 # sao locais do arquivo vanilla e vao junto. Gerado por docs/dev/regen_cathedral_overrides.py; regerar a cada atualizacao do jogo.
+# 1.21.0: o OR do is_enabled vai num custom_tooltip (ci_cathedral_fulfillment_disabled_desc), como o vanilla faz em is_enabled de
+# predios (00_special_buildings.txt), porque o tooltip do is_enabled so mostra falhas.
 
-# MANUS: conferir — cópia da 1.20.1, sem o province_modifier, o market_modifier, o trade_good_need e o ai_value novos do vanilla 1.21; regerar de pam_buildings.txt:60-378 reaplicando as mudanças Imperialis, ou manter assim
 @illustration_catholic_grand_cathedral = "gfx/interface/illustrations/holding_types/pam_temple_romanesque.dds"
 @illustration_catholic_gothic_cathedral = "gfx/interface/illustrations/holding_types/pam_temple_gothic.dds"
 @illustration_orthodox_grand_cathedral = "gfx/interface/illustrations/holding_types/temple_orthodox.dds"
@@ -44,6 +45,7 @@ great_project_cathedral_01 = {
 		graphical_regions = { graphical_western graphical_mena graphical_india graphical_mediterranean graphical_steppe graphical_east_asia graphical_siberia }
 	}
 
+
 	#We only build this through Decision -> Great Projects
 	can_construct_potential = {
 		always = no #This should never show up
@@ -52,9 +54,12 @@ great_project_cathedral_01 = {
 	# Imperialis (marco 3, 3b.2): os modificadores da catedral tambem valem para a realizacao espiritual propria do Imperialis
 	is_enabled = {
 		scope:holder = {
-			OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; embrulhar em custom_tooltip = { text = <chave nova> OR = { ... } } (pede localização nova) ou deixar (só afeta o tooltip)
-				has_spiritual_fulfillment_type = christian_fulfillment
-				has_spiritual_fulfillment_type = ci_imperial_fulfillment
+			custom_tooltip = {
+				text = ci_cathedral_fulfillment_disabled_desc
+				OR = {
+					has_spiritual_fulfillment_type = christian_fulfillment
+					has_spiritual_fulfillment_type = ci_imperial_fulfillment
+				}
 			}
 			government_has_flag = government_is_ecclesiastical
 		}
@@ -69,8 +74,17 @@ great_project_cathedral_01 = {
 	
 	county_modifier = {
 		prosperity_growth_factor = 0.1
-		monthly_county_control_growth_factor = 0.05 # MANUS: conferir — modificador removido no 1.21; trocar por control_baseline_add = 10 (o que o vanilla 1.21 fez neste prédio) ou por monthly_control_change_when_below_baseline_mult = 0.05 (troca mecânica)
+		control_baseline_add = 10
 		religious_tax_mult = 0.1
+	}
+
+	province_modifier = {
+		province_size_baseline_add = pam_cathedral_province_size_baseline_tier_1
+		trade_good_books_paper_production_add = special_building_books_output
+	}
+	market_modifier = {
+		trade_good_books_paper_buy_price_mult = special_building_production_buy_price
+		trade_good_jewelry_sell_price_mult = special_building_need_sell_price
 	}
 
 	on_complete = {	
@@ -93,16 +107,29 @@ great_project_cathedral_01 = {
 	}
 	
 	ai_value = {
-		base = 100
+		base = 10
 		ai_pious_building_preference_modifier = yes
 		modifier = { # Fill all building slots before going for special buildings
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 1 }
 	}
-	
+
 	next_building = great_project_cathedral_02
 	great_project_type = pam_cathedral_01
+	trade_good_need = {
+		trade_good = trade_good_jewelry
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			province_modifier = {
+				monthly_religious_tax = special_building_need_tax
+			}
+		}
+	}
 
 	flag = grand_cathedral_flag
 	flag = great_project_cathedral_building
@@ -149,9 +176,12 @@ great_project_cathedral_02 = {
 	# Imperialis (marco 3, 3b.2): os modificadores da catedral tambem valem para a realizacao espiritual propria do Imperialis
 	is_enabled = {
 		scope:holder = {
-			OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; embrulhar em custom_tooltip = { text = <chave nova> OR = { ... } } (pede localização nova) ou deixar (só afeta o tooltip)
-				has_spiritual_fulfillment_type = christian_fulfillment
-				has_spiritual_fulfillment_type = ci_imperial_fulfillment
+			custom_tooltip = {
+				text = ci_cathedral_fulfillment_disabled_desc
+				OR = {
+					has_spiritual_fulfillment_type = christian_fulfillment
+					has_spiritual_fulfillment_type = ci_imperial_fulfillment
+				}
 			}
 			government_has_flag = government_is_ecclesiastical
 		}
@@ -166,8 +196,17 @@ great_project_cathedral_02 = {
 	
 	county_modifier = {
 		prosperity_growth_factor = 0.2
-		monthly_county_control_growth_factor = 0.1 # MANUS: conferir — modificador removido no 1.21; trocar por control_baseline_add = 15 (o que o vanilla 1.21 fez neste prédio) ou por monthly_control_change_when_below_baseline_mult = 0.1 (troca mecânica)
+		control_baseline_add = 15
 		religious_tax_mult = 0.15
+	}
+
+	province_modifier = {
+		province_size_baseline_add = pam_cathedral_province_size_baseline_tier_2
+		trade_good_books_paper_production_add = special_building_books_output
+	}
+	market_modifier = {
+		trade_good_books_paper_buy_price_mult = special_building_production_buy_price
+		trade_good_jewelry_sell_price_mult = special_building_need_sell_price
 	}
 
 	on_complete = {	
@@ -190,16 +229,30 @@ great_project_cathedral_02 = {
 	}
 	
 	ai_value = {
-		base = 100
+		base = 10
 		ai_pious_building_preference_modifier = yes
 		modifier = {
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 2 }
 	}
-	
+
 	next_building = great_project_cathedral_03
 	great_project_type = pam_cathedral_02
+
+	trade_good_need = {
+		trade_good = trade_good_jewelry
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			province_modifier = {
+				monthly_religious_tax = special_building_need_tax
+			}
+		}
+	}
 
 	flag = grand_cathedral_flag
 	flag = great_project_cathedral_building
@@ -246,9 +299,12 @@ great_project_cathedral_03 = {
 	# Imperialis (marco 3, 3b.2): os modificadores da catedral tambem valem para a realizacao espiritual propria do Imperialis
 	is_enabled = {
 		scope:holder = {
-			OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; embrulhar em custom_tooltip = { text = <chave nova> OR = { ... } } (pede localização nova) ou deixar (só afeta o tooltip)
-				has_spiritual_fulfillment_type = christian_fulfillment
-				has_spiritual_fulfillment_type = ci_imperial_fulfillment
+			custom_tooltip = {
+				text = ci_cathedral_fulfillment_disabled_desc
+				OR = {
+					has_spiritual_fulfillment_type = christian_fulfillment
+					has_spiritual_fulfillment_type = ci_imperial_fulfillment
+				}
 			}
 			government_has_flag = government_is_ecclesiastical
 		}
@@ -263,8 +319,17 @@ great_project_cathedral_03 = {
 	
 	county_modifier = {
 		prosperity_growth_factor = 0.3
-		monthly_county_control_growth_factor = 0.15 # MANUS: conferir — modificador removido no 1.21; trocar por control_baseline_add = 20 (o que o vanilla 1.21 fez neste prédio) ou por monthly_control_change_when_below_baseline_mult = 0.15 (troca mecânica)
+		control_baseline_add = 20
 		religious_tax_mult = 0.2
+	}
+
+	province_modifier = {
+		province_size_baseline_add = pam_cathedral_province_size_baseline_tier_3
+		trade_good_books_paper_production_add = special_building_books_output
+	}
+	market_modifier = {
+		trade_good_books_paper_buy_price_mult = special_building_production_buy_price
+		trade_good_jewelry_sell_price_mult = special_building_need_sell_price
 	}
 
 	on_complete = {	
@@ -287,15 +352,29 @@ great_project_cathedral_03 = {
 	}
 	
 	ai_value = {
-		base = 100
+		base = 10
 		ai_pious_building_preference_modifier = yes
 		modifier = {
 			factor = 0
 			free_building_slots > 0
 		}
+		ai_special_district_modifier = { LEVEL = 3 }
 	}
-	
+
 	great_project_type = pam_cathedral_03
+
+	trade_good_need = {
+		trade_good = trade_good_jewelry
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+		not_rite_parameter = luxury_forbidden
+
+		modifiers = {
+			province_modifier = {
+				monthly_religious_tax = special_building_need_tax
+			}
+		}
+	}
 
 	flag = grand_cathedral_flag
 	flag = great_project_cathedral_building

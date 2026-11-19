@@ -1,0 +1,4 @@
+﻿l_english:
+ # Imperialis (1.21.0): failure text of the cathedral is_enabled (common/buildings/zzz_ci_cathedral_buildings.txt), in the style of
+ # celestial_great_barracks_enabled_desc (buildings_l_english.yml)
+ ci_cathedral_fulfillment_disabled_desc: "[holder.GetShortUIName|U] [holder.LocalPlayerString( 'do', 'does' )] not use Christian or Imperialis [spiritual_fulfillment|E]"
