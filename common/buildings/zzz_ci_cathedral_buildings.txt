@@ -3,6 +3,7 @@
 # ficaria desligada (sem os modificadores de piedade, opiniao e desenvolvimento) para o titular Imperialis. As constantes @illustration_*
 # sao locais do arquivo vanilla e vao junto. Gerado por docs/dev/regen_cathedral_overrides.py; regerar a cada atualizacao do jogo.
 
+# MANUS: conferir — cópia da 1.20.1, sem o province_modifier, o market_modifier, o trade_good_need e o ai_value novos do vanilla 1.21; regerar de pam_buildings.txt:60-378 reaplicando as mudanças Imperialis, ou manter assim
 @illustration_catholic_grand_cathedral = "gfx/interface/illustrations/holding_types/pam_temple_romanesque.dds"
 @illustration_catholic_gothic_cathedral = "gfx/interface/illustrations/holding_types/pam_temple_gothic.dds"
 @illustration_orthodox_grand_cathedral = "gfx/interface/illustrations/holding_types/temple_orthodox.dds"
@@ -12,7 +13,7 @@ great_project_cathedral_01 = {
 		desc = cathedral_domicile_desc
 	}
 
-	type_icon = "icon_structure_cathedral.dds"
+	type_icon = "special_buildings/cathedral.dds"
 	#Catholic
 		asset = {
 			type = pdxmesh
@@ -51,7 +52,7 @@ great_project_cathedral_01 = {
 	# Imperialis (marco 3, 3b.2): os modificadores da catedral tambem valem para a realizacao espiritual propria do Imperialis
 	is_enabled = {
 		scope:holder = {
-			OR = {
+			OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; embrulhar em custom_tooltip = { text = <chave nova> OR = { ... } } (pede localização nova) ou deixar (só afeta o tooltip)
 				has_spiritual_fulfillment_type = christian_fulfillment
 				has_spiritual_fulfillment_type = ci_imperial_fulfillment
 			}
@@ -67,9 +68,9 @@ great_project_cathedral_01 = {
 	}
 	
 	county_modifier = {
-		development_growth_factor = 0.1
-		monthly_county_control_growth_factor = 0.05
-		tax_mult = 0.1
+		prosperity_growth_factor = 0.1
+		monthly_county_control_growth_factor = 0.05 # MANUS: conferir — modificador removido no 1.21; trocar por control_baseline_add = 10 (o que o vanilla 1.21 fez neste prédio) ou por monthly_control_change_when_below_baseline_mult = 0.05 (troca mecânica)
+		religious_tax_mult = 0.1
 	}
 
 	on_complete = {	
@@ -100,7 +101,8 @@ great_project_cathedral_01 = {
 		}
 	}
 	
-	type = great_building
+	next_building = great_project_cathedral_02
+	great_project_type = pam_cathedral_01
 
 	flag = grand_cathedral_flag
 	flag = great_project_cathedral_building
@@ -111,7 +113,7 @@ great_project_cathedral_02 = {
 		desc = cathedral_domicile_tier_2_desc
 	}
 
-	type_icon = "icon_structure_cathedral.dds"
+	type_icon = "special_buildings/cathedral.dds"
 	asset = {
 		type = pdxmesh
 		name = "pam_generic_gothic_01_a_mesh"
@@ -147,7 +149,7 @@ great_project_cathedral_02 = {
 	# Imperialis (marco 3, 3b.2): os modificadores da catedral tambem valem para a realizacao espiritual propria do Imperialis
 	is_enabled = {
 		scope:holder = {
-			OR = {
+			OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; embrulhar em custom_tooltip = { text = <chave nova> OR = { ... } } (pede localização nova) ou deixar (só afeta o tooltip)
 				has_spiritual_fulfillment_type = christian_fulfillment
 				has_spiritual_fulfillment_type = ci_imperial_fulfillment
 			}
@@ -163,9 +165,9 @@ great_project_cathedral_02 = {
 	}
 	
 	county_modifier = {
-		development_growth_factor = 0.2
-		monthly_county_control_growth_factor = 0.1
-		tax_mult = 0.15
+		prosperity_growth_factor = 0.2
+		monthly_county_control_growth_factor = 0.1 # MANUS: conferir — modificador removido no 1.21; trocar por control_baseline_add = 15 (o que o vanilla 1.21 fez neste prédio) ou por monthly_control_change_when_below_baseline_mult = 0.1 (troca mecânica)
+		religious_tax_mult = 0.15
 	}
 
 	on_complete = {	
@@ -196,7 +198,8 @@ great_project_cathedral_02 = {
 		}
 	}
 	
-	type = great_building
+	next_building = great_project_cathedral_03
+	great_project_type = pam_cathedral_02
 
 	flag = grand_cathedral_flag
 	flag = great_project_cathedral_building
@@ -207,7 +210,7 @@ great_project_cathedral_03 = {
 		desc = cathedral_domicile_tier_3_desc
 	}
 
-	type_icon = "icon_structure_cathedral.dds"
+	type_icon = "special_buildings/cathedral.dds"
 	asset = {
 		type = pdxmesh
 		name = "pam_generic_gothic_02_a_mesh"
@@ -243,7 +246,7 @@ great_project_cathedral_03 = {
 	# Imperialis (marco 3, 3b.2): os modificadores da catedral tambem valem para a realizacao espiritual propria do Imperialis
 	is_enabled = {
 		scope:holder = {
-			OR = {
+			OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; embrulhar em custom_tooltip = { text = <chave nova> OR = { ... } } (pede localização nova) ou deixar (só afeta o tooltip)
 				has_spiritual_fulfillment_type = christian_fulfillment
 				has_spiritual_fulfillment_type = ci_imperial_fulfillment
 			}
@@ -259,9 +262,9 @@ great_project_cathedral_03 = {
 	}
 	
 	county_modifier = {
-		development_growth_factor = 0.3
-		monthly_county_control_growth_factor = 0.15
-		tax_mult = 0.2
+		prosperity_growth_factor = 0.3
+		monthly_county_control_growth_factor = 0.15 # MANUS: conferir — modificador removido no 1.21; trocar por control_baseline_add = 20 (o que o vanilla 1.21 fez neste prédio) ou por monthly_control_change_when_below_baseline_mult = 0.15 (troca mecânica)
+		religious_tax_mult = 0.2
 	}
 
 	on_complete = {	
@@ -292,7 +295,7 @@ great_project_cathedral_03 = {
 		}
 	}
 	
-	type = great_building
+	great_project_type = pam_cathedral_03
 
 	flag = grand_cathedral_flag
 	flag = great_project_cathedral_building

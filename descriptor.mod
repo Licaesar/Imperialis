@@ -3,4 +3,4 @@ tags={
 	"Religion"
 }
 name="Cultus Imperialis"
-supported_version="1.20.*"
+supported_version="1.21.*"

@@ -782,11 +782,11 @@ ci_pam_great_projects_events.0003 = {
 			#These are triggered this way to avoid crowding option with trait icons
 			trigger_if = {
 				limit = {
-					OR = {
+					OR = { # MANUS: conferir — OR com um item só; trocar o bloco por has_trait = pilgrim ou deixar (o vanilla faz igual de propósito, para não lotar a opção de ícones de traço)
 						has_trait = pilgrim
 					}
 				}
-				OR = {
+				OR = { # MANUS: conferir — OR com um item só; trocar o bloco por has_trait = pilgrim ou deixar (o vanilla faz igual de propósito, para não lotar a opção de ícones de traço)
 					has_trait = pilgrim
 				}
 			}

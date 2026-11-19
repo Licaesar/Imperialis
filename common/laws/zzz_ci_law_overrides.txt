@@ -18,8 +18,8 @@ same_faith_theocratic_succession_law = {
 		}
 	}
 	succession = {
-		order_of_succession = theocratic
+		order_of_succession = theocratic # MANUS: conferir — o vanilla 1.21 tirou order_of_succession e pool_character_config desta lei; apagar esta linha e a do pool_character_config (fica só faith = same_faith) ou manter a ordem teocrática antiga
 		faith = same_faith
-		pool_character_config = pool_theocratic_succession
+		pool_character_config = pool_theocratic_succession # MANUS: conferir — o vanilla 1.21 tirou order_of_succession e pool_character_config desta lei; apagar esta linha e a do order_of_succession (fica só faith = same_faith) ou manter a ordem teocrática antiga
 	}
 }

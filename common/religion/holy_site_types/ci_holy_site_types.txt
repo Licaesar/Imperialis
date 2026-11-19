@@ -17,13 +17,13 @@ ci_ravenna = {
 	county_holder_character_modifier = {
 		monthly_piety = 1
 		clergy_opinion = 10
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
-		county_opinion_add = 1
+		prosperity_growth_factor = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -52,7 +52,7 @@ ci_olympus = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 	}
 

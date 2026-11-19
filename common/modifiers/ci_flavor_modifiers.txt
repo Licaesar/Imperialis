@@ -34,7 +34,7 @@ ci_liber_sanguinis_modifier = {
 # Found a Scholam: condado, permanente
 ci_scholam_legis_modifier = {
 	icon = learning_positive
-	development_growth_factor = 0.2
-	county_opinion_add = 5
-	monthly_county_control_growth_factor = 0.05
+	prosperity_growth_factor = 0.2
+	popular_opinion_add = 5
+	monthly_control_change_when_below_baseline_mult = 0.05
 }

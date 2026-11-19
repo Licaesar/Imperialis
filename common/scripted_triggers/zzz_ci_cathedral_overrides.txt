@@ -5,6 +5,8 @@
 
 pam_cathedral_project_requirements_trigger = {
 	has_pam_dlc_trigger = yes
+	is_landless_adventurer = no
+	is_landless_merchant = no
 	highest_held_title_tier >= tier_duchy
 	# Imperialis (marco 3, 3b.2): a catedral tambem vale para a realizacao espiritual propria do Imperialis
 	OR = {
