@@ -18,16 +18,18 @@ increase_papabile_score_interaction = {
 		faith ?= { has_doctrine_parameter = has_clerical_electors }
 		pam_pope_is_head_of_faith_or_rite_trigger = yes
 		# Imperialis: o titulo da chefia da fe (k_sol), nao so o k_papal_state (como pam_college_election_title_has_electors_trigger)
+		# Imperialis (1.21.0): so any_elector, de proposito (decisao do autor, 19/11/2026); o vanilla 1.21 aceita tambem
+		# holder ?= { primary_title = { any_elector = {} } }
 		trigger_if = {
 			limit = { exists = faith.religious_head_title }
 			faith.religious_head_title = {
-				any_elector = {} # MANUS: conferir — o vanilla 1.21 aceita também holder ?= { primary_title = { any_elector = {} } }; trocar por OR = { any_elector = {} holder ?= { primary_title = { any_elector = {} } } } ou manter como está
+				any_elector = {}
 				is_title_created = yes
 			}
 		}
 		trigger_else = {
 			title:k_papal_state ?= {
-				any_elector = {} # MANUS: conferir — o vanilla 1.21 aceita também holder ?= { primary_title = { any_elector = {} } }; trocar por OR = { any_elector = {} holder ?= { primary_title = { any_elector = {} } } } ou manter como está
+				any_elector = {}
 				is_title_created = yes
 			}
 		}
@@ -64,7 +66,7 @@ increase_papabile_score_interaction = {
 					is_ai = yes
 				}
 				scope:recipient = {
-					OR = { # MANUS: conferir — OR complexo demais para o tooltip que só mostra falhas; é cópia do vanilla 1.21 (mesma interação), sugestão: deixar
+					OR = {
 						is_papabile = yes
 						is_close_or_extended_family_of = scope:actor
 						custom_tooltip = {

@@ -1,7 +1,9 @@
-﻿# Override de same_faith_theocratic_succession_law (common/laws/00_succession_laws.txt, CK3 1.20.0.3), copia do vanilla.
+﻿# Override de same_faith_theocratic_succession_law (common/laws/00_succession_laws.txt, CK3 1.21.0), copia do vanilla.
 # Mudanca marcada com 'Imperialis' (marco 3, fase 3a): a lei teocratica padrao (grupo succession_rel_head, ordem theocratic com
 # pool de personagens) nao vale para fe com colegio de cardeais. O jogo a aplicava sozinho ao titular do k_sol, e com ela ativa o
 # titulo ficava com succession_result_type = generate_from_template (gera um sucessor), nao election (colegio), como o do Papa.
+# 1.21.0: o vanilla tirou order_of_succession = theocratic e pool_character_config desta lei; o Imperialis os mantem de
+# proposito (decisao do autor, 19/11/2026). A ordem do can_keep segue o vanilla 1.21.
 # Regerar a partir do vanilla a cada atualizacao do jogo.
 
 same_faith_theocratic_succession_law = {
@@ -10,16 +12,16 @@ same_faith_theocratic_succession_law = {
 
 	shown_in_encyclopedia = no
 	can_keep = {
-		religion != religion:christianity_religion
 		faith = {
 			religious_head = root
 			has_doctrine = doctrine_spiritual_head
 			NOT = { has_doctrine_parameter = has_clerical_electors } # Imperialis: a fe com colegio de cardeais usa a lei eletiva
 		}
+		religion != religion:christianity_religion
 	}
 	succession = {
-		order_of_succession = theocratic # MANUS: conferir — o vanilla 1.21 tirou order_of_succession e pool_character_config desta lei; apagar esta linha e a do pool_character_config (fica só faith = same_faith) ou manter a ordem teocrática antiga
+		order_of_succession = theocratic # Imperialis (1.21.0): mantido de proposito; o vanilla 1.21 tirou esta linha
 		faith = same_faith
-		pool_character_config = pool_theocratic_succession # MANUS: conferir — o vanilla 1.21 tirou order_of_succession e pool_character_config desta lei; apagar esta linha e a do order_of_succession (fica só faith = same_faith) ou manter a ordem teocrática antiga
+		pool_character_config = pool_theocratic_succession # Imperialis (1.21.0): mantido de proposito; o vanilla 1.21 tirou esta linha
 	}
 }
