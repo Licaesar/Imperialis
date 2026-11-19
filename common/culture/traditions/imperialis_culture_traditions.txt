@@ -9,7 +9,7 @@
 	}
 	parameters = {
 		unlock_maa_cataphract = yes
-		unlock_horse_pastures_building = yes # MANUS: conferir — parâmetro removido no 1.21 (não faz nada e mostra a chave crua); apagar a linha ou trocar por unlock_horse_archer_paddocks_building = yes
+		unlock_horse_archer_paddocks_building = yes # 1.21: was unlock_horse_pastures_building (horse_pastures_* removed); vanilla tradition_horse_lords unlocks this line
 		unlock_maa_horse_archers = yes
 
 		unlock_warrior_monk_units = yes
