@@ -1,5 +1,5 @@
 ﻿# Override dos tres efeitos vanilla que disparam os eventos das obras de catedral (common/scripted_effects/pam_effects.txt,
-# CK3 1.20.1), copias do vanilla. Mudanca marcada com "Imperialis" (marco 4, fase 4b): cada trigger_event passa por
+# CK3 1.21.0), copias do vanilla. Mudanca marcada com "Imperialis" (marco 4, fase 4b): cada trigger_event passa por
 # ci_cathedral_route_event_effect, que manda a fe Imperialis para a copia ci_ do evento (events/ci_cathedral_events.txt).
 # Gerado por docs/dev/regen_cathedral_events.py; regerar a cada atualizacao do jogo.
 
