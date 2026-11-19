@@ -1,6 +1,8 @@
-﻿# Override de increase_papabile_score_interaction (common/character_interactions/pam_interactions.txt, CK3 1.20.0.3), copia do vanilla.
+﻿# Override de increase_papabile_score_interaction (common/character_interactions/pam_interactions.txt, CK3 1.21.0), copia do vanilla.
 # Mudanca marcada com 'Imperialis' (marco 3, fase 3a.2): a interacao exigia o titulo k_papal_state com eleitores; agora aceita o
 # titulo da chefia da fe, que e o k_sol para a fe Imperialis. Regerar a partir do vanilla a cada atualizacao do jogo.
+# 1.21.0: entrou o ai_frequency_by_tier_government_override do mercador (igual ao vanilla); o filter_tags repetido do vanilla nao
+# vai junto (Imperialis: so limpeza); is_available continua so com any_elector (Imperialis, decisao do autor de 19/11/2026).
 
 increase_papabile_score_interaction = {
 	category = interaction_category_religion

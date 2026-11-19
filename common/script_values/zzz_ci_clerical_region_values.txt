@@ -1,4 +1,4 @@
-﻿# Override de seis valores de custo de titulos eclesiasticos (common/script_values/pam_values.txt, CK3 1.20.0.3), copias do vanilla.
+﻿# Override de seis valores de custo de titulos eclesiasticos (common/script_values/pam_values.txt, CK3 1.21.0), copias do vanilla.
 # Mudanca (marcada na primeira linha de cada condicao): o vanilla cobra piedade por condado de jure SO da religiao crista; com
 # regioes clericais o Imperialis passaria a pagar 0. Agora contam os condados cristaos e os da religiao Imperialis.
 # Marco 3, fase 3b.1. Regerar a partir do vanilla a cada atualizacao do jogo.

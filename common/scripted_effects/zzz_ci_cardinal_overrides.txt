@@ -1,4 +1,4 @@
-﻿# Override de grant_cardinal_title_effect (common/scripted_effects/11_dlc_pam_scripted_effects.txt, CK3 1.20.1), copia do vanilla.
+﻿# Override de grant_cardinal_title_effect (common/scripted_effects/11_dlc_pam_scripted_effects.txt, CK3 1.21.0), copia do vanilla.
 # 1.20.1: entrou o divorcio do novo cardeal quando o rito proibe casamento clerical (igual ao vanilla).
 # Mudancas marcadas com 'Imperialis' (marco 3, fase 3a): o colegio da fe Imperialis nao usa o pool global de Roma
 # (roma_cardinalates) e da nome unico aos cardinalatos. Regerar a partir do vanilla a cada atualizacao do jogo.

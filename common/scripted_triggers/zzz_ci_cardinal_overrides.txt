@@ -1,4 +1,4 @@
-﻿# Overrides de pam_pope_is_head_of_faith_or_rite_trigger e pam_leads_college_of_cardinals_trigger (common/scripted_triggers/pam_scripted_triggers.txt, CK3 1.20.1; a 1.20.1 acrescentou a linha faith.main_rite).
+﻿# Overrides de pam_pope_is_head_of_faith_or_rite_trigger e pam_leads_college_of_cardinals_trigger (common/scripted_triggers/pam_scripted_triggers.txt, CK3 1.21.0; a 1.20.1 acrescentou a linha faith.main_rite).
 # Mudanca marcada com 'Imperialis' (marco 3, fase 3a): o Ministorum (k_sol) faz o papel do papa para o colegio de cardeais.
 # Sem isto, grant_cardinal_title_effect e pam_seed_cardinals_effect nao concedem cardinalatos a fe Imperialis.
 # Escopo: personagem.

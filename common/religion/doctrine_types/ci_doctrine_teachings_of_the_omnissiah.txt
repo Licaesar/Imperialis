@@ -1,7 +1,7 @@
 ﻿# Teachings of the Omnissiah (marco 4, fase 4c; aprovado pelo autor). Modelo: special_doctrine_is_christian_faith (Teachings of Jesus),
 # que o vanilla lista na religiao. Nasceu com o que era comum as quatro doutrinas de identidade dos ritos (temple_authority_cult_*), que
 # sairam em 11/10/2026 por decisao do autor; nessa data o autor tirou tambem as virtudes de aprendizado e o parametro de educacao mistica.
-#  - same_faith_different_rite_opinion / _county_opinion_add: rivalidade media entre ritos (como tenet_communal_identity).
+#  - same_faith_different_rite_opinion / _popular_opinion_add: rivalidade media entre ritos (como tenet_communal_identity).
 #  - block_from_create_hof_parameter: esconde a decisao vanilla create_hof_decision (Establish a Ecclesia Maximus), que criaria um Head
 #    of Faith aleatorio com prioridade sobre o k_sol. O chefe da fe so nasce pela decisao ci_found_ministorum_decision.
 #  - heresy_threshold = 100: protege os quatro ritos canonicos contra serem tratados como heresia por divergencia (a divergencia so de
