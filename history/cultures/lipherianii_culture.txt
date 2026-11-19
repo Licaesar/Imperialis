@@ -1,10 +1,15 @@
 ﻿# Historico de inovacoes da cultura lipherianii_culture (playtest do marco 4, 10/10/2026): sem este arquivo a cultura comecava sem nenhuma
 # inovacao (por isso nao recrutava Armored Footmen, que exige innovation_quilted_armor). Copia de history/cultures/greek.txt do
-# vanilla 1.20 (mesma heranca bizantina). Recopiar a cada atualizacao do jogo.
+# vanilla 1.21.0 (mesma heranca bizantina). Recopiar a cada atualizacao do jogo.
+# 1.21.0 (19/11/2026): recopiado do greek.txt 1.21 (era early_medieval em 866, datas e inovacoes novas). A copia da 1.20 nao
+# tinha mudanca propria alem deste cabecalho (suposicao: o greek.txt 1.20 nao esta mais no disco para comparar).
 
 # Greek from the Byzantine group
 
-# MANUS: conferir — cópia do greek.txt 1.20; o greek.txt 1.21 mudou a era (early_medieval já em 866), datas e inovações; recopiar do vanilla 1.21 (resolve também os innovation_prosperity_*) ou manter assim
+866.1.1 = {
+	join_era = culture_era_early_medieval
+}
+
 867.1.1 = {
 	discover_innovation = innovation_motte
 	discover_innovation = innovation_bannus
@@ -17,19 +22,21 @@
 	discover_innovation = innovation_currency_01
 	discover_innovation = innovation_crop_rotation
 	discover_innovation = innovation_ledger
+	discover_innovation = innovation_city_planning
+	#
+	discover_innovation = innovation_currency_02
 }
 
 950.1.1 = {
 	discover_innovation = innovation_barracks
 	discover_innovation = innovation_mustering_grounds
+	discover_innovation = innovation_pattern_welding
 	#
-	discover_innovation = innovation_city_planning
 	discover_innovation = innovation_casus_belli
-	#
-	join_era = culture_era_early_medieval
 }
 
 1066.1.1 = {
+	discover_innovation = innovation_battlements
 	discover_innovation = innovation_horseshoes
 	discover_innovation = innovation_mangonel
 	discover_innovation = innovation_house_soldiers
@@ -38,8 +45,12 @@
 	discover_innovation = innovation_hereditary_rule
 	discover_innovation = innovation_prosperity_02	
 	discover_innovation = innovation_royal_prerogative
-	discover_innovation = innovation_currency_02
 	discover_innovation = innovation_chronicle_writing
+	discover_innovation = innovation_heavy_plow
+	discover_innovation = innovation_prospecting
+	discover_innovation = innovation_coppicing
+	discover_innovation = innovation_monasticism
+	discover_innovation = innovation_craft_ordinances
 	#
 }
 
@@ -48,13 +59,14 @@
 }
 
 1178.1.1 = {
-	discover_innovation = innovation_battlements
+	discover_innovation = innovation_glassmaking
 	discover_innovation = innovation_armilary_sphere
 	discover_innovation = innovation_heraldry
 	discover_innovation = innovation_trebuchet
 	discover_innovation = innovation_hoardings
 	discover_innovation = innovation_land_grants
 	discover_innovation = innovation_prosperity_03
+	discover_innovation = innovation_currency_03
 	discover_innovation = innovation_castle_baileys
 	discover_innovation = innovation_men_at_arms
 	discover_innovation = innovation_divine_right
@@ -62,4 +74,9 @@
 	discover_innovation = innovation_burhs
 	discover_innovation = innovation_baliffs
 	discover_innovation = innovation_manorialism
+	discover_innovation = innovation_windmills
+	discover_innovation = innovation_guilds
+	discover_innovation = innovation_merchant_law
+	discover_innovation = innovation_vaulting
+	discover_innovation = innovation_riveted_mail
 }
