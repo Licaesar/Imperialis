@@ -1,6 +1,6 @@
 ﻿# Override de GetActualBishopTitle e GetActualBishopTitlePossessive (titulo do capelao) com as entradas do Cultus Imperialis.
 # ATENCAO: o jogo so permite sobrescrever uma chave inteira, entao este arquivo e uma copia das duas chaves vanilla
-# do CK3 1.20.1 (00_divinity_custom_loc.txt) com uma unica insercao por chave, marcada com "# Cultus Imperialis".
+# do CK3 1.21.0.3 (00_divinity_custom_loc.txt) com uma unica insercao por chave, marcada com "# Cultus Imperialis".
 # Regenerar a cada atualizacao do jogo (Workspace\Meus Mods CK3\docs\dev\regen_imperialis_custom_loc.py).
 # As outras 22 chaves que este arquivo sobrescrevia eram versoes antigas e copias de outro mod; foram removidas em 03/10/2026.
 

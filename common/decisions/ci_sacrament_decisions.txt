@@ -34,6 +34,8 @@ ci_pam_decision_confession = {
 	sort_order = 110
 	
 	is_shown = {
+		is_landless_adventurer = no
+		is_landless_merchant = no
 		has_spiritual_fulfillment_type = ci_imperial_fulfillment # Imperialis
 		# Imperialis (4d, decisao do autor): sem o tenet Confession, que nenhum rito do Imperialis tem
 		has_pam_dlc_trigger = yes
@@ -108,17 +110,18 @@ ci_pam_decision_act_of_devotion = {
 
 	ai_check_interval_by_tier = {
 		barony = 0
-		county = 60
-		duchy = 60
-		kingdom = 48
+		county = 120
+		duchy = 120
+		kingdom = 60
 		empire = 48
-		hegemony = 24
+		hegemony = 12
 	}
 
 	sort_order = 80
 	
 	is_shown = {
 		has_spiritual_fulfillment_type = ci_imperial_fulfillment # Imperialis
+		has_fulfillment_parameter = sp_act_of_devotion_decision
 		has_pam_dlc_trigger = yes
 		is_landless_adventurer = no
 	}
@@ -189,10 +192,10 @@ ci_pam_mentor_sp_decision = {
 
 	ai_check_interval_by_tier = {
 		barony = 0
-		county = 24
-		duchy = 24
-		kingdom = 12
-		empire = 12
+		county = 120
+		duchy = 120
+		kingdom = 60
+		empire = 24
 		hegemony = 12
 	}
 
@@ -200,6 +203,7 @@ ci_pam_mentor_sp_decision = {
 	
 	is_shown = {
 		has_spiritual_fulfillment_type = ci_imperial_fulfillment # Imperialis
+		has_fulfillment_parameter = sp_mentor_in_sp
 		has_pam_dlc_trigger = yes
 	}
 
@@ -385,9 +389,9 @@ ci_pam_promulgate_word_of_pious_deeds_decision = {
 
 	ai_check_interval_by_tier = {
 		barony = 0
-		county = 24
-		duchy = 24
-		kingdom = 12
+		county = 120
+		duchy = 120
+		kingdom = 24
 		empire = 12
 		hegemony = 12
 	}
@@ -395,6 +399,9 @@ ci_pam_promulgate_word_of_pious_deeds_decision = {
 	sort_order = 110
 
 	is_shown = {
+		# Imperialis (1.21.0): corrige o erro vanilla do nome do parametro (unlocks_pam_propagate_word_of_my_piety_decision nao existe;
+		# a chancelaria define unlocks_pam_promulgate_word_of_pious_deeds_decision, 11_ecclesiastical_domicile_buildings.txt:2287)
+		domicile ?= { has_domicile_parameter = unlocks_pam_promulgate_word_of_pious_deeds_decision }
 		pam_can_hold_cardinalate_trigger = yes
 		is_clergy = yes
 		has_spiritual_fulfillment_type = ci_imperial_fulfillment # Imperialis

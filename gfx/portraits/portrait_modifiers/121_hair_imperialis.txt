@@ -56,10 +56,11 @@ ci_hairstyles_imperialis = {
 					has_character_flag = has_scripted_appearance
 				}
 			}
-			# Different likelyhood of a clean shaven look in different cultures
+			# Different likelyhood of a clean shaven look in different cultures; diasporic courts take the local fashion, not the custom of shaving
 			modifier = {
 				add = @african_clothing_no_hair_chance
 				portrait_african_clothing_trigger = yes
+				NOT = { portrait_dresses_like_domicile_locals_trigger = { CULTURE_SCOPE = scope:culture } }
 			}
 			modifier = {
 				add = 20
@@ -68,6 +69,7 @@ ci_hairstyles_imperialis = {
 					portrait_malay_clothing_trigger = yes
 					portrait_southeast_asian_clothing_trigger = yes
 				}
+				NOT = { portrait_dresses_like_domicile_locals_trigger = { CULTURE_SCOPE = scope:culture } }
 			}
 			modifier = {
 				add = 2000
@@ -419,7 +421,7 @@ ci_hairstyles_imperialis = {
 		weight = {
 			base = 0
 			modifier = { # Men
-				add = 15
+				add = 10
 				is_female = no
 				OR = {
 					NOT = { exists = this }

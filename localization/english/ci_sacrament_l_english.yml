@@ -147,6 +147,8 @@
  ci_pam_decision_events.0007.desc.outro:0 "The Communion and the anointing complete, I can plan for who will pray for me."
  ci_pam_decision_events.0007.intro:0 "So has passed the accounting of my sins. Some debts are counted in coppers, others in crowns.\n\nMy confessor presents the consecrated bread and wine of the Communion."
  ci_pam_decision_events.0007.t:0 "Last Rites: Bread, Wine and Oil"
+ ci_pam_decision_events.0015.a:0 ""Nothing is impossible with the [ROOT.Char.GetFaith.HighGodName]!""
+ ci_pam_decision_events.0015.a.tt:0 "$ci_pam_decision_events.0015.b.tt$ and $ci_pam_decision_events.0015.c.tt$"
  ci_pam_decision_events.0015.b:0 ""I have many a miracle to my name.""
  ci_pam_decision_events.0015.b.flavor:0 "Why settle for the Papacy, when you could be canonized?"
  ci_pam_decision_events.0015.b.tt:0 "#V Increase Chance of Canonization#! after death\n#weak Requires a [dynasty|E] to be canonized#!"
