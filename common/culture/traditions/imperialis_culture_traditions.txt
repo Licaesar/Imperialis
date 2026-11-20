@@ -26,9 +26,10 @@
 	}
 	# 1.21.0: horse_pastures (stationed light cavalry, horse archers, levies) was removed; the paddocks unlocked above
 	# cover the horse archers, and these give back the light cavalry part. Flat, in every province of the culture, as
-	# vanilla traditions do for stationed regiments (tradition_hunters): the value of horse_pastures_03 and cavalry_stables_3,
-	# the middle of the five building levels. It does not need a building, so it does not touch the vanilla paddocks
-	# (Divine Intervention overrides the whole military district).
+	# vanilla traditions do for stationed regiments (tradition_ep2_avid_falconers, tradition_ep3_audacious_cadets): the value
+	# of horse_pastures_03 (of 8 levels in 1.20) and cavalry_stables_3 (of 5 in 1.21). It needs no building and stacks with
+	# cavalry_stables, as horse_pastures stacked with stables in 1.20. It does not touch the vanilla paddocks (Divine
+	# Intervention overrides the whole military district).
 	province_modifier = {
 		stationed_light_cavalry_damage_mult = 0.15
 		stationed_light_cavalry_toughness_mult = 0.15
