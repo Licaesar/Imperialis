@@ -9,7 +9,7 @@
  ci_pam_great_projects_events.0002.desc:0 "While the ecclesiastes may consult the Codex Imperialis, it is holy images that show the faithful the truth and glory of the Omnissiah.\n\nWith the necessary funds gathered and painters assembled, I must decide which scenes of the sacred history will adorn the vaults, walls, and ceilings."
  ci_pam_great_projects_events.0002.e:0 "The Omnissiah's mind aflame with the light of the sun."
  ci_pam_great_projects_events.0002.f:0 "The Omnissiah tending the wounds of the Legio."
- ci_pam_great_projects_events.0002.learning_xp:0 "Once the [grand_cathedral|E] is completed, its [point_of_interest|E] will provide @skill_learning_icon![learning|E] [lifestyle_experience|lE], and [spiritual_fulfillment|E] to the faithful"
+ ci_pam_great_projects_events.0002.learning_xp:0 "Once the [grand_cathedral|E] is completed, its [point_of_interest|E] will provide @skill_learning_icon![learning|E] [lifestyle_experience|E], and [spiritual_fulfillment|E] to the faithful"
  ci_pam_great_projects_events.0002.mystic_xp:0 "Once the [grand_cathedral|E] is completed, its [point_of_interest|E] will provide increased [trait_level_track_xp|E] for those with the [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )] [trait|E]"
  ci_pam_great_projects_events.0002.piety:0 "Once the [grand_cathedral|E] is completed, its [point_of_interest|E] will provide @piety_icon![piety|E]"
  ci_pam_great_projects_events.0002.pilgrim_xp:0 "Once the [grand_cathedral|E] is completed, its [point_of_interest|E] will provide [trait_level_track_xp|E] for those with the [GetTrait('pilgrim').GetName( GetNullCharacter )] [trait|E]"
