@@ -24,6 +24,15 @@
 		heavy_infantry_toughness_mult = 0.1
 		knight_effectiveness_mult = 0.1
 	}
+	# 1.21.0: horse_pastures (stationed light cavalry, horse archers, levies) was removed; the paddocks unlocked above
+	# cover the horse archers, and these give back the light cavalry part. Flat, in every province of the culture, as
+	# vanilla traditions do for stationed regiments (tradition_hunters): the value of horse_pastures_03 and cavalry_stables_3,
+	# the middle of the five building levels. It does not need a building, so it does not touch the vanilla paddocks
+	# (Divine Intervention overrides the whole military district).
+	province_modifier = {
+		stationed_light_cavalry_damage_mult = 0.15
+		stationed_light_cavalry_toughness_mult = 0.15
+	}
 	cost = {
 		prestige = 2000
 	}
