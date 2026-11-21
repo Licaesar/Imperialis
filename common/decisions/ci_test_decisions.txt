@@ -1,4 +1,4 @@
-﻿# DECISAO DE TESTE COMENTADA PARA PUBLICACAO (versao 1.10, 12/10/2026). Para testar de novo, descomente este arquivo e os outros dois.
+﻿# DECISAO DE TESTE ATIVA (21/11/2026, a pedido do autor, para varios testes). Comentar os tres arquivos antes de publicar o mod.
 ##############################################
 # CULTUS IMPERIALIS - DECISAO DE TESTE (TEMPORARIA)
 # Monta o cenario de teste sem cheat. COMENTAR ESTE ARQUIVO, common/scripted_effects/ci_test_effects.txt e
