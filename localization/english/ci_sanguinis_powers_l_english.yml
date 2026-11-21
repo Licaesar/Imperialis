@@ -1,17 +1,6 @@
 ﻿l_english:
  # Sanguinis (marco 6, fase 6d). Texto criado pelo Claude e contado ao autor.
 
- ci_custos_sanguinis_court_position:0 "Custos Sanguinis"
- ci_custos_sanguinis_court_position_desc:0 "The Custos Sanguinis keeps the divine blood: watching over the health of the Sanguinis of the family, the births of their children and the purity of the line."
- ci_custos_sanguinis_court_position_job:0 "Keeping the divine blood"
- ci_custos_sanguinis_employer_custom_effect_description:0 "Every year, you and the living Sanguinis of your close family gain #V Guarded Blood#! (+0.2 [health|E], +10% fertility) while the position is filled"
- ci_custos_sanguinis_needs_sanguinis_tt:0 "You or someone of your close family carries the divine blood (Sanguinis)"
- ci_custos_sanguinis_aptitude_sanguinis:0 "Carries the divine blood"
- ci_custos_sanguinis_aptitude_zealous:0 "Zealous"
- ci_custos_sanguinis_aptitude_theologian:0 "Theologian"
- ci_guarded_blood_modifier:0 "Guarded Blood"
- ci_guarded_blood_modifier_desc:0 "A Custos Sanguinis watches over this child of the divine blood."
-
  ci_sanguinis_blessing_interaction:0 "Blessing of the Blood"
  ci_sanguinis_blessing_interaction_desc:0 "I will lay my hands upon [recipient.GetShortUIName] and let a little of the blood of the Omnissiah strengthen [recipient.GetHerHim]. It will cost me, as every gift of the blood does."
  ci_sanguinis_blessing_interaction_actor_toast:0 "Blessing of the Blood"
