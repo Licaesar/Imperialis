@@ -4,6 +4,7 @@
 
  custodia_imperialis_name:0 "Custodia Imperialis"
  custodia_imperialis_desc:0 "To defend the Imperium is a sacred calling. The faithful train in arms alongside the warriors of the realm, mastering horse and blade so that martial strength may serve both the Emperor and the divine."
+ ci_custodia_imperialis_omnissiae_only_tt:0 "Only for #V Omnissiae#! faiths"
 
  administratum_name:0 "Administratum Imperialis"
  administratum_desc:0 "An empire must be governed as carefully as it is won. Its courtiers and stewards seek distinction through service, competing for influence while keeping the far-reaching affairs of the realm in order."

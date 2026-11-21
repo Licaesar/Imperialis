@@ -7,32 +7,40 @@
 		3 = 6.dds
 		4 = indomitable_azatani.dds
 	}
+	# 21/11/2026 (autor): cavalaria pesada e arqueira, mistura de Devoted Horsemanship, Iron Cavalry, Imperial Tagmata e Warrior
+	# Monks; so para fes da religiao Omnissiae (como o tradition_visigothic_codes e o tradition_tgp_warrior_monks do vanilla).
+	is_shown = {
+		culture_head ?= {
+			has_religion = religion:imperialis_religion
+		}
+	}
+	can_pick = {
+		custom_tooltip = {
+			text = ci_custodia_imperialis_omnissiae_only_tt
+			scope:character = {
+				has_religion = religion:imperialis_religion
+			}
+		}
+	}
 	parameters = {
 		unlock_maa_cataphract = yes
-		unlock_horse_archer_paddocks_building = yes # 1.21: was unlock_horse_pastures_building (horse_pastures_* removed); vanilla tradition_horse_lords unlocks this line
+		unlock_maa_cataphract_archers = yes # tradition_mpo_iron_cavalry
 		unlock_maa_horse_archers = yes
+		unlock_horse_archer_paddocks_building = yes # 1.21: era unlock_horse_pastures_building (horse_pastures_* removidos); como o tradition_horse_lords
 
 		unlock_warrior_monk_units = yes
 		prowess_from_religious_traits = yes
 		culture_clergy_can_fight = yes
 		monastery_prowess_martial_bonus = yes
 	}
-	# Marco 6, fase 6e: infantaria pesada e cavaleiros (a Legio e a Sororitas)
 	character_modifier = {
-		prowess_per_piety_level = 1
-		heavy_infantry_damage_mult = 0.1
-		heavy_infantry_toughness_mult = 0.1
-		knight_effectiveness_mult = 0.1
-	}
-	# 1.21.0: horse_pastures (stationed light cavalry, horse archers, levies) was removed; the paddocks unlocked above
-	# cover the horse archers, and these give back the light cavalry part. Flat, in every province of the culture, as
-	# vanilla traditions do for stationed regiments (tradition_ep2_avid_falconers, tradition_ep3_audacious_cadets): the value
-	# of horse_pastures_03 (of 8 levels in 1.20) and cavalry_stables_3 (of 5 in 1.21). It needs no building and stacks with
-	# cavalry_stables, as horse_pastures stacked with stables in 1.20. It does not touch the vanilla paddocks (Divine
-	# Intervention overrides the whole military district).
-	province_modifier = {
-		stationed_light_cavalry_damage_mult = 0.15
-		stationed_light_cavalry_toughness_mult = 0.15
+		prowess_per_piety_level = 1 # tradition_tgp_warrior_monks
+		movement_speed = 0.1 # tradition_devoted_horsemanship
+		counter_efficiency = 0.1 # tradition_ep3_imperial_tagmata
+		men_at_arms_title_limit = 1 # tradition_ep3_imperial_tagmata
+		heavy_cavalry_max_size_add = 2 # tradition_ep3_imperial_tagmata; vale tambem para os catafractarios arqueiros (tipo heavy_cavalry)
+		archer_cavalry_max_size_add = 2
+		knight_effectiveness_mult = 0.1 # Sororitas (marco 6, fase 6e)
 	}
 	cost = {
 		prestige = 2000
