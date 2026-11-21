@@ -23,24 +23,24 @@
 		}
 	}
 	parameters = {
-		unlock_maa_cataphract = yes
-		unlock_maa_cataphract_archers = yes # tradition_mpo_iron_cavalry
-		unlock_maa_horse_archers = yes
+		
 		unlock_horse_archer_paddocks_building = yes # 1.21: era unlock_horse_pastures_building (horse_pastures_* removidos); como o tradition_horse_lords
-
 		unlock_warrior_monk_units = yes
 		prowess_from_religious_traits = yes
 		culture_clergy_can_fight = yes
 		monastery_prowess_martial_bonus = yes
+		unlock_maa_cataphract = yes
+		unlock_maa_cataphract_archers = yes # tradition_mpo_iron_cavalry
+		unlock_maa_horse_archers = yes
 	}
 	character_modifier = {
 		prowess_per_piety_level = 1 # tradition_tgp_warrior_monks
 		movement_speed = 0.1 # tradition_devoted_horsemanship
 		counter_efficiency = 0.1 # tradition_ep3_imperial_tagmata
 		men_at_arms_title_limit = 1 # tradition_ep3_imperial_tagmata
+		knight_effectiveness_mult = 0.1 # Sororitas (marco 6, fase 6e)
 		heavy_cavalry_max_size_add = 2 # tradition_ep3_imperial_tagmata; vale tambem para os catafractarios arqueiros (tipo heavy_cavalry)
 		archer_cavalry_max_size_add = 2
-		knight_effectiveness_mult = 0.1 # Sororitas (marco 6, fase 6e)
 	}
 	cost = {
 		prestige = 2000
