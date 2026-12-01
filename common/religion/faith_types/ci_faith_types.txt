@@ -14,7 +14,7 @@ imperialis = {
 	faith_details = {
 		religion = imperialis_religion
 		color = { 0.36 0.20 0.35 }
-		icon = imperialis
+		icon = ci_imperialis
 	}
 
 	# Eminentes: Roma, Jerusalem e Ravena (ci_ravenna, sede do Ministorum e sepultura da Helaena; terceiro eminente, o ultimo).
@@ -63,7 +63,7 @@ ci_lex_omnissiah = {
 	faith_details = {
 		religion = imperialis_religion
 		color = { 0.85 0.75 0.25 }
-		icon = omnissiah
+		icon = ci_omnissiah
 	}
 
 	# Eminentes: Jerusalem (onde o Omnissiah desceu) e o Monte Olimpo (onde e sepultado). Roma e Ravena, sedes do Ministorum, ficam so

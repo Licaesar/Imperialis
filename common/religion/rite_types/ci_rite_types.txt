@@ -36,7 +36,7 @@ sororitas = {
 	faith = imperialis
 
 	color = { 0.80 0.10 0.10 }
-	icon = sororitas
+	icon = ci_sororitas
 
 	tenets = {
 		tenet_unrelenting_faith
@@ -62,7 +62,7 @@ omnissiah = {
 	faith = ci_lex_omnissiah # Lex Omnissiah (marco 5, fase 5b); antes imperialis
 
 	color = { 0.85 0.75 0.25 }
-	icon = omnissiah
+	icon = ci_omnissiah
 
 	tenets = {
 		tenet_mendicant_preachers
@@ -84,7 +84,7 @@ homus = {
 	faith = ci_lex_omnissiah # Lex Omnissiah (marco 5, fase 5b); antes imperialis
 
 	color = { 0.25 0.55 0.85 }
-	icon = homus
+	icon = ci_homus
 
 	tenets = {
 		tenet_mendicant_preachers

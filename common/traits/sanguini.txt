@@ -1,7 +1,7 @@
 ﻿### The Blood of Sanguini
 sanguini_1 = {
 	inbreeding_chance = -1
-	icon = sanguini_1.dds
+	icon = ci_sanguini_1.dds
 	ruler_designer_cost = 0
 	group = sanguini
 	category = health
@@ -30,7 +30,7 @@ sanguini_1 = {
 
 sanguini_2 = {
 	inbreeding_chance = -1
-	icon = sanguini_2.dds
+	icon = ci_sanguini_2.dds
 	ruler_designer_cost = 0
 	group = sanguini
 	category = health
@@ -58,7 +58,7 @@ sanguini_2 = {
 
 sanguini_3 = {
 	inbreeding_chance = -1
-	icon = sanguini_3.dds
+	icon = ci_sanguini_3.dds
 	ruler_designer_cost = 0
 	group = sanguini
 	category = health
@@ -95,7 +95,7 @@ sanguini_3 = {
 
 sanguini_4 = {
 	inbreeding_chance = -1
-	icon = sanguini_4.dds
+	icon = ci_sanguini_4.dds
 	ruler_designer_cost = 0
 	group = sanguini
 	category = health
@@ -132,7 +132,7 @@ sanguini_4 = {
 
 sanguini_5 = {
 	inbreeding_chance = -1
-	icon = sanguini_5.dds
+	icon = ci_sanguini_5.dds
 	ruler_designer_cost = 0
 	group = sanguini
 	category = health
@@ -168,6 +168,7 @@ sanguini_5 = {
 }
 
 apostolus = {
+	icon = ci_apostolus.dds
 	category = fame
 	birth = 0
 	inherit_chance = 100
